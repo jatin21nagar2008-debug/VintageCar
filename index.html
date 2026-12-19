@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAJPUT LUXURY CARS — Vintage &amp; Classic Car Restoration</title>
+  <meta name="description" content="Rajput Luxury Cars specializes in vintage and classic automobile restoration, modification, interior customization, and heritage exterior styling.">
+  <meta property="og:title" content="RAJPUT LUXURY CARS — Timeless Beauty. Classic Elegance.">
+  <meta property="og:description" content="Preserving Heritage. Creating Timeless Masterpieces.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='24' fill='%230c0806'/%3E%3Ccircle cx='24' cy='24' r='20' fill='none' stroke='%23d6b672' stroke-width='2'/%3E%3Ctext x='24' y='30' text-anchor='middle' font-family='Georgia,serif' font-size='20' font-weight='700' fill='%23d6b672'%3ER%3C/text%3E%3C/svg%3E">
+
+  <!-- Classic Serif & Refined Sans Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Rajput Luxury Cars Home">
+        <svg class="brand-crest" viewBox="0 0 48 48" width="38" height="38" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="1.2"/>
+          <circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 2"/>
+          <path d="M24 7 L26.5 11.5 L24 13 L21.5 11.5 Z" fill="currentColor"/>
+          <text x="24" y="29" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="13" font-weight="600" letter-spacing="1" fill="currentColor">R</text>
+          <path d="M16 35 Q24 38.5 32 35" fill="none" stroke="currentColor" stroke-width="1"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">RAJPUT</span>
+          <span class="brand-sub">LUXURY CARS</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#collection" class="nav-link">Our Collection</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#collection" class="mobile-nav-link">Our Collection</a></li>
+        <li><a href="#services" class="mobile-nav-link">Services</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-menu-footer">
+        <a href="https://www.instagram.com/rajput_luxurycars/" target="_blank" rel="noopener noreferrer" class="mobile-ig-link">
+          @rajput_luxurycars
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero-media" aria-hidden="true">
+        <!-- Animated approaching vintage car fallback (plays smoothly while no local MP4 is added) -->
+        <img src="assets/images/hero-vintage.jpg" alt="" class="hero-img">
+        <div class="hero-light-sweep"></div>
+
+        <!-- Ready-to-use Hero Background Video Slot:
+             Drop your classic car clip at assets/videos/hero-car.mp4 and uncomment the <source> line below. -->
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/images/hero-vintage.jpg">
+          <!-- <source src="assets/videos/hero-car.mp4" type="video/mp4"> -->
+        </video>
+
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-frame" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow hero-animate" style="--delay: 0.1s">
+            <span class="eyebrow-line"></span>
+            <span>Heritage Coachworks</span>
+          </p>
+
+          <h1 class="hero-title hero-animate" style="--delay: 0.25s">
+            TIMELESS BEAUTY.<br>
+            <span class="gold-text">CLASSIC ELEGANCE.</span>
+          </h1>
+
+          <div class="hero-divider hero-animate" style="--delay: 0.4s" aria-hidden="true">
+            <span class="diamond"></span>
+          </div>
+
+          <p class="hero-subtitle hero-animate" style="--delay: 0.5s">
+            Preserving Heritage. Creating Timeless Masterpieces.
+          </p>
+
+          <div class="hero-actions hero-animate" style="--delay: 0.65s">
+            <a href="#collection" class="btn btn-gold">Explore Our Collection</a>
+            <a href="#contact" class="btn btn-outline-ivory">Contact Us</a>
+          </div>
+        </div>
+      </div>
+
+      <a href="#collection" class="hero-scroll" aria-label="Scroll to Our Collection">
+        <span class="hero-scroll-text">Discover</span>
+        <span class="hero-scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ================= VINTAGE CAR GALLERY ================= -->
+    <section class="section section-ivory" id="collection">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Curated Inspiration</p>
+          <h2 class="section-title">Our Collection</h2>
+          <div class="ornament" aria-hidden="true">
+            <span class="ornament-line"></span>
+            <span class="ornament-diamond"></span>
+            <span class="ornament-line"></span>
+          </div>
+          <p class="collection-disclaimer">
+            Visual examples only &mdash; not completed client projects.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card reveal" data-lightbox-src="assets/images/gallery-rolls-royce.jpg" data-lightbox-title="Classic Rolls-Royce" data-lightbox-subtitle="Grand Touring Heritage Silhouette" tabindex="0" role="button" aria-label="View Classic Rolls-Royce photograph">
+            <div class="gallery-media">
+              <img src="assets/images/gallery-rolls-royce.jpg" alt="Classic two-tone cream and espresso vintage Rolls-Royce style motorcar parked beside heritage stone arches" loading="lazy">
+              <div class="gallery-inner-frame" aria-hidden="true"></div>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-index">01</span>
+              <div class="gallery-meta">
+                <h3>Classic Rolls-Royce</h3>
+                <p>Aristocratic Coachbuilt Saloon</p>
+              </div>
+              <span class="gallery-arrow" aria-hidden="true">&nearr;</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-lightbox-src="assets/images/gallery-mercedes.jpg" data-lightbox-title="Vintage Mercedes-Benz" data-lightbox-subtitle="European Post-War Luxury Coupe" tabindex="0" role="button" aria-label="View Vintage Mercedes-Benz photograph">
+            <div class="gallery-media">
+              <img src="assets/images/gallery-mercedes.jpg" alt="Restored obsidian black 1950s vintage Mercedes-Benz classic luxury coupe in a cobblestone courtyard" loading="lazy">
+              <div class="gallery-inner-frame" aria-hidden="true"></div>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-index">02</span>
+              <div class="gallery-meta">
+                <h3>Vintage Mercedes-Benz</h3>
+                <p>Continental Grand Tourer</p>
+              </div>
+              <span class="gallery-arrow" aria-hidden="true">&nearr;</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-lightbox-src="assets/images/gallery-ambassador.jpg" data-lightbox-title="Vintage Ambassador" data-lightbox-subtitle="Timeless Indian Heritage Icon" tabindex="0" role="button" aria-label="View Vintage Ambassador photograph">
+            <div class="gallery-media">
+              <img src="assets/images/gallery-ambassador.jpg" alt="Gleaming warm ivory cream vintage Ambassador style classic heritage sedan under a sandstone verandah" loading="lazy">
+              <div class="gallery-inner-frame" aria-hidden="true"></div>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-index">03</span>
+              <div class="gallery-meta">
+                <h3>Vintage Ambassador</h3>
+                <p>Classic Heritage Sedan</p>
+              </div>
+              <span class="gallery-arrow" aria-hidden="true">&nearr;</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-lightbox-src="assets/images/gallery-chevrolet.jpg" data-lightbox-title="Classic Chevrolet" data-lightbox-subtitle="Mid-Century Two-Tone American Icon" tabindex="0" role="button" aria-label="View Classic Chevrolet photograph">
+            <div class="gallery-media">
+              <img src="assets/images/gallery-chevrolet.jpg" alt="Two-tone dark brown and cream 1950s classic Chevrolet Bel Air style coupe with chrome trim" loading="lazy">
+              <div class="gallery-inner-frame" aria-hidden="true"></div>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-index">04</span>
+              <div class="gallery-meta">
+                <h3>Classic Chevrolet</h3>
+                <p>Mid-Century Two-Tone Coupe</p>
+              </div>
+              <span class="gallery-arrow" aria-hidden="true">&nearr;</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-lightbox-src="assets/images/gallery-ford.jpg" data-lightbox-title="Vintage Ford" data-lightbox-subtitle="Pre-War Roadster Craftsmanship" tabindex="0" role="button" aria-label="View Vintage Ford photograph">
+            <div class="gallery-media">
+              <img src="assets/images/gallery-ford.jpg" alt="Restored deep black 1930s vintage Ford Model A style roadster inside a sunlit timber coach house" loading="lazy">
+              <div class="gallery-inner-frame" aria-hidden="true"></div>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-index">05</span>
+              <div class="gallery-meta">
+                <h3>Vintage Ford</h3>
+                <p>Pre-War Open Roadster</p>
+              </div>
+              <span class="gallery-arrow" aria-hidden="true">&nearr;</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-lightbox-src="assets/images/gallery-royal.jpg" data-lightbox-title="Royal Classic Cars" data-lightbox-subtitle="Ceremonial Palace Tourer Tradition" tabindex="0" role="button" aria-label="View Royal Classic Cars photograph">
+            <div class="gallery-media">
+              <img src="assets/images/gallery-royal.jpg" alt="Majestic 1930s champagne ivory and mahogany royal ceremonial open-top vintage tourer beneath a palace archway" loading="lazy">
+              <div class="gallery-inner-frame" aria-hidden="true"></div>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-index">06</span>
+              <div class="gallery-meta">
+                <h3>Royal Classic Cars</h3>
+                <p>Ceremonial Palace Tourer</p>
+              </div>
+              <span class="gallery-arrow" aria-hidden="true">&nearr;</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OUR SERVICES ================= -->
+    <section class="section section-espresso" id="services">
+      <div class="container">
+        <div class="section-header section-header-light reveal">
+          <p class="section-eyebrow">What We Do</p>
+          <h2 class="section-title">Our Services</h2>
+          <div class="ornament" aria-hidden="true">
+            <span class="ornament-line"></span>
+            <span class="ornament-diamond"></span>
+            <span class="ornament-line"></span>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-media">
+              <img src="assets/images/service-restoration.jpg" alt="Vintage car steel fender restoration inside a heritage wooden workshop" loading="lazy">
+              <span class="service-numeral" aria-hidden="true">I</span>
+            </div>
+            <div class="service-body">
+              <h3>Vintage Car Restoration</h3>
+              <p>Full coachwork, chassis &amp; chrome revival.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-media">
+              <img src="assets/images/service-modification.jpg" alt="Polished classic vintage straight-six engine bay with brass and chrome carburetors" loading="lazy">
+              <span class="service-numeral" aria-hidden="true">II</span>
+            </div>
+            <div class="service-body">
+              <h3>Classic Car Modification</h3>
+              <p>Refined upgrades true to classic heritage.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-media">
+              <img src="assets/images/service-interior.jpg" alt="Hand-stitched cognac leather seats and lacquered walnut burl dashboard inside a classic saloon" loading="lazy">
+              <span class="service-numeral" aria-hidden="true">III</span>
+            </div>
+            <div class="service-body">
+              <h3>Vintage Interior Customization</h3>
+              <p>Hand-stitched leather &amp; walnut wood cabins.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-media">
+              <img src="assets/images/service-exterior.jpg" alt="Freshly mirror-polished dark espresso vintage fender with chrome headlamp and antique gold pinstripe" loading="lazy">
+              <span class="service-numeral" aria-hidden="true">IV</span>
+            </div>
+            <div class="service-body">
+              <h3>Classic Exterior Styling</h3>
+              <p>Heritage paint, coachlines &amp; chrome trim.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT US ================= -->
+    <section class="section section-parchment" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="portrait-frame">
+              <img src="assets/images/about-craftsmanship.jpg" alt="Artisan hands gently polishing the gleaming chrome radiator cap of a classic black vintage luxury car" loading="lazy">
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <p class="section-eyebrow">About Rajput Luxury Cars</p>
+            <h2 class="about-title">THE ART OF KEEPING HISTORY ALIVE</h2>
+            <div class="ornament ornament-left" aria-hidden="true">
+              <span class="ornament-line"></span>
+              <span class="ornament-diamond"></span>
+            </div>
+            <p class="about-text">
+              We specialize in vintage automobile styling and customization, bringing timeless classics back to life with passion, craftsmanship and attention to detail.
+            </p>
+            <div class="about-signature">
+              <span class="signature-rule" aria-hidden="true"></span>
+              <span>Rajput Luxury Cars</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="section section-black" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="corner corner-tl" aria-hidden="true"></div>
+          <div class="corner corner-tr" aria-hidden="true"></div>
+          <div class="corner corner-bl" aria-hidden="true"></div>
+          <div class="corner corner-br" aria-hidden="true"></div>
+
+          <p class="section-eyebrow">Private Inquiries</p>
+          <h2 class="contact-title">LET&rsquo;S RESTORE A LEGEND</h2>
+          <div class="ornament" aria-hidden="true">
+            <span class="ornament-line"></span>
+            <span class="ornament-diamond"></span>
+            <span class="ornament-line"></span>
+          </div>
+
+          <div class="contact-actions">
+            <a href="https://wa.me/910000000000?text=Hello%20Rajput%20Luxury%20Cars%2C%20I%20would%20like%20to%20inquire%20about%20vintage%20car%20restoration%20and%20styling." target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+              <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              WhatsApp Us
+            </a>
+
+            <a href="tel:+910000000000" class="btn btn-outline-gold">
+              <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Call Now
+            </a>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <span class="detail-label">Instagram</span>
+              <a href="https://www.instagram.com/rajput_luxurycars/" target="_blank" rel="noopener noreferrer" class="detail-value detail-link">
+                @rajput_luxurycars
+              </a>
+            </div>
+            <div class="contact-detail-item">
+              <span class="detail-label">Phone (Placeholder)</span>
+              <a href="tel:+910000000000" class="detail-value detail-link">+91 00000 00000</a>
+            </div>
+            <div class="contact-detail-item">
+              <span class="detail-label">Studio Address (Placeholder)</span>
+              <span class="detail-value">Workshop Address Upon Inquiry, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <svg class="footer-crest" viewBox="0 0 48 48" width="42" height="42" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="1.1"/>
+          <circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 2"/>
+          <path d="M24 7 L26.5 11.5 L24 13 L21.5 11.5 Z" fill="currentColor"/>
+          <text x="24" y="29" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="13" font-weight="600" letter-spacing="1" fill="currentColor">R</text>
+          <path d="M16 35 Q24 38.5 32 35" fill="none" stroke="currentColor" stroke-width="1"/>
+        </svg>
+        <p class="footer-name">RAJPUT LUXURY CARS</p>
+        <p class="footer-tagline">&ldquo;Where Every Classic Has A Story.&rdquo;</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://www.instagram.com/rajput_luxurycars/" target="_blank" rel="noopener noreferrer" class="footer-ig" aria-label="Follow Rajput Luxury Cars on Instagram">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+          <span>Instagram &mdash; @rajput_luxurycars</span>
+        </a>
+      </div>
+
+      <div class="footer-divider" aria-hidden="true"></div>
+
+      <p class="footer-copy">Copyright &copy; 2026 Rajput Luxury Cars. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ================= LIGHTBOX MODAL ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightboxTitle">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">&times;</button>
+    <div class="lightbox-content">
+      <div class="lightbox-frame">
+        <img src="" alt="" id="lightboxImg">
+      </div>
+      <div class="lightbox-caption">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxSubtitle"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= WHATSAPP QUICK MESSAGE POPUP ================= -->
+  <div class="wa-widget" id="waWidget">
+    <div class="wa-popup" id="waPopup" role="dialog" aria-modal="false" aria-hidden="true" aria-labelledby="waPopupTitle">
+      <div class="wa-popup-header">
+        <div class="wa-popup-brand">
+          <span class="wa-avatar" aria-hidden="true">R</span>
+          <div>
+            <h3 id="waPopupTitle">Rajput Luxury Cars</h3>
+            <p><span class="wa-status-dot" aria-hidden="true"></span>Typically replies promptly</p>
+          </div>
+        </div>
+        <button class="wa-close" id="waClose" type="button" aria-label="Close WhatsApp chat">&times;</button>
+      </div>
+
+      <form class="wa-popup-body" id="waForm">
+        <div class="wa-greeting">
+          Namaste &mdash; message us directly on WhatsApp.
+        </div>
+
+        <div class="wa-chips" aria-label="Quick inquiry topics">
+          <button type="button" class="wa-chip" data-message="Hello Rajput Luxury Cars, I would like to inquire about Vintage Car Restoration.">Restoration</button>
+          <button type="button" class="wa-chip" data-message="Hello Rajput Luxury Cars, I am interested in Vintage Interior Customization.">Interior</button>
+          <button type="button" class="wa-chip" data-message="Hello Rajput Luxury Cars, I would like to know more about Classic Exterior Styling.">Exterior</button>
+        </div>
+
+        <label class="wa-field">
+          <span>Your Name (Optional)</span>
+          <input type="text" id="waName" name="name" placeholder="e.g. Vikram Singh" autocomplete="name">
+        </label>
+
+        <label class="wa-field">
+          <span>Message</span>
+          <textarea id="waMessage" name="message" rows="3" placeholder="Tell us about your classic car...">Hello Rajput Luxury Cars, I would like to inquire about vintage car restoration and styling.</textarea>
+        </label>
+
+        <button type="submit" class="wa-send-btn">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          Send on WhatsApp
+        </button>
+
+        <p class="wa-note">Update <code>WHATSAPP_NUMBER</code> in <code>script.js</code> with your real WhatsApp number.</p>
+      </form>
+    </div>
+
+    <button class="wa-fab" id="waFab" type="button" aria-label="Open WhatsApp message popup" aria-expanded="false" aria-controls="waPopup">
+      <svg class="wa-fab-icon" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.79 14.08c-.24.67-1.4 1.29-1.93 1.37-.49.07-1.12.1-1.81-.11-.42-.13-.95-.31-1.64-.61-2.88-1.24-4.76-4.14-4.9-4.33-.14-.19-1.17-1.56-1.17-2.97s.74-2.1 1-2.39c.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.67.79 1.96.93.29.14.48.22.55.34.07.12.07.7-.17 1.36z"/>
+      </svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
