@@ -253,13 +253,15 @@ button {
   padding: 2rem 1.5rem 2.5rem;
   transform: translateY(-16px);
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
-  transition: opacity 0.35s var(--ease-heritage), transform 0.35s var(--ease-heritage);
+  transition: opacity 0.35s var(--ease-heritage), transform 0.35s var(--ease-heritage), visibility 0.35s;
 }
 
 .mobile-menu.open {
   transform: translateY(0);
   opacity: 1;
+  visibility: visible;
   pointer-events: auto;
 }
 
@@ -317,6 +319,7 @@ button {
   inset: 0;
   z-index: 0;
   overflow: hidden;
+  pointer-events: none;
 }
 
 /* Smooth approaching-car motion fallback (car glides forward out of courtyard) */
@@ -396,6 +399,7 @@ button {
 .hero-overlay {
   position: absolute;
   inset: 0;
+  pointer-events: none;
   background:
     linear-gradient(
       to right,
@@ -1216,12 +1220,14 @@ button {
   background: rgba(8, 5, 3, 0.94);
   backdrop-filter: blur(8px);
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
-  transition: opacity 0.35s var(--ease-heritage);
+  transition: opacity 0.35s var(--ease-heritage), visibility 0.35s;
 }
 
 .lightbox.open {
   opacity: 1;
+  visibility: visible;
   pointer-events: auto;
 }
 
@@ -1297,10 +1303,7 @@ button {
   right: clamp(1rem, 2.5vw, 1.75rem);
   bottom: clamp(1rem, 2.5vw, 1.75rem);
   z-index: 1500;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0.85rem;
+  pointer-events: none;
 }
 
 .wa-fab {
@@ -1315,6 +1318,7 @@ button {
   color: var(--deep-black);
   border: 1px solid rgba(244, 238, 225, 0.45);
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.48);
+  pointer-events: auto;
   transition: transform 0.3s var(--ease-heritage), box-shadow 0.3s ease;
 }
 
@@ -1345,20 +1349,25 @@ button {
 }
 
 .wa-popup {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 0.75rem);
   width: min(335px, calc(100vw - 2rem));
   background: linear-gradient(180deg, #1e140e 0%, #110b08 100%);
   border: 1px solid var(--gold-line);
   box-shadow: 0 24px 56px rgba(0, 0, 0, 0.65);
   overflow: hidden;
   opacity: 0;
+  visibility: hidden;
   transform: translateY(14px) scale(0.96);
   transform-origin: bottom right;
   pointer-events: none;
-  transition: opacity 0.3s var(--ease-heritage), transform 0.35s var(--ease-heritage);
+  transition: opacity 0.3s var(--ease-heritage), transform 0.35s var(--ease-heritage), visibility 0.3s;
 }
 
 .wa-popup.open {
   opacity: 1;
+  visibility: visible;
   transform: translateY(0) scale(1);
   pointer-events: auto;
 }

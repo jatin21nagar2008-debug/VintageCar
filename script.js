@@ -5,8 +5,8 @@
 (function () {
   'use strict';
 
-  /* Replace with your real WhatsApp number (country code + digits only, no + or spaces) */
-  const WHATSAPP_NUMBER = '910000000000';
+  /* Official WhatsApp number (India country code + 10 digits) */
+  const WHATSAPP_NUMBER = '918814948934';
 
   const header = document.getElementById('siteHeader');
   const navToggle = document.getElementById('navToggle');
@@ -47,6 +47,13 @@
 
     document.addEventListener('keydown', function (event) {
       if (event.key === 'Escape' && mobileMenu.classList.contains('open')) {
+        closeMobileMenu();
+      }
+    });
+
+    document.addEventListener('click', function (event) {
+      if (!mobileMenu.classList.contains('open')) return;
+      if (!mobileMenu.contains(event.target) && !navToggle.contains(event.target)) {
         closeMobileMenu();
       }
     });
@@ -255,7 +262,13 @@
       const body = rawMessage || 'Hello Rajput Luxury Cars, I would like to inquire about vintage car restoration.';
       const finalText = name ? 'Name: ' + name + '\n' + body : body;
       const waUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(finalText);
-      window.open(waUrl, '_blank', 'noopener,noreferrer');
+      const link = document.createElement('a');
+      link.href = waUrl;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
       setWaPopupOpen(false);
     });
   }
